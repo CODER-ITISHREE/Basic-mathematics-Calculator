@@ -1,25 +1,58 @@
-# Basic-mathematics-Calculator
+# 🧮 Basic Mathematics Calculator
 
-A basic calculator is a device designed to perform fundamental arithmetic operations: addition, subtraction, multiplication, and division. These calculators are typically simple in design and easy to use, making them suitable for everyday calculations like balancing a checkbook or figuring out tips according to Moglix
-A basic mathematics calculator built using HTML, CSS, and JavaScript functions as an interactive web application that performs fundamental arithmetic operations.
-HTML (Structure):
-The HTML file (index.html) defines the calculator's layout. This includes:
-A display area, typically an input field, to show numbers and results.
-Buttons for digits (0-9).
-Buttons for basic arithmetic operators (+, -, *, /).
-Buttons for special functions like "equals" (=) and "clear" (C or AC).
-The overall arrangement of these elements is often achieved using div containers and potentially table elements for a structured grid layout.
-CSS (Styling):
-The CSS file (style.css) dictates the visual appearance of the calculator. This involves:
-Styling the display area (e.g., background color, font size, text alignment).
-Styling the buttons (e.g., size, color, hover effects, borders, text alignment).
-Arranging the layout of the calculator using properties like display: grid or flexbox for responsive design.
-Ensuring the calculator is visually appealing and user-friendly.
-JavaScript (Functionality):
-The JavaScript file (script.js) provides the calculator's interactive logic:
-Event Listeners: Attaches event listeners to the buttons to detect clicks.
-Input Handling: Captures button clicks (numbers and operators) and appends them to the display area.
-Calculation Logic: Parses the mathematical expression entered by the user.
-Evaluation: Performs the arithmetic calculation based on the operators and numbers.
-Display Update: Updates the display area with the result of the calculation or the current input.
-Clear Functionality: Implements a function to clear the display and reset the calculator.
+A simple, interactive, and user-friendly web-based calculator developed using **HTML, CSS, and JavaScript**. This project performs fundamental mathematical operations through a clean and responsive interface.
+
+## 🚀 Features
+
+- **Addition (+):** Performs addition of numbers.
+- **Subtraction (−):** Calculates the difference between numbers.
+- **Multiplication (×):** Multiplies two or more numbers.
+- **Division (÷):** Divides numbers and handles division operations.
+- **Clear (AC):** Clears the calculator display.
+- **Interactive Interface:** Easy-to-use buttons and display.
+- **Responsive Design:** Designed to provide a convenient experience across different screen sizes.
+
+## 🛠️ Technologies Used
+
+- **HTML5** – Defines the structure and layout of the calculator.
+- **CSS3** – Provides styling, button designs, layout, and visual appearance.
+- **JavaScript** – Implements calculator functionality and arithmetic operations.
+
+## 📂 Project Structure
+
+```text
+Basic-mathematics-Calculator/
+│
+├── Calculatorr.html
+├── calculator.css
+├── calculator.js
+└── README.md
+```
+
+## ⚙️ How to Run the Project
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/CODER-ITISHREE/Basic-mathematics-Calculator.git
+   ```
+
+2. Open the project folder.
+3. Open `Calculatorr.html` in your web browser.
+4. Start performing mathematical calculations.
+
+##  Project Objective
+
+The main objective of this project is to develop a basic mathematical calculator while gaining practical experience in frontend web development, JavaScript programming, event handling, and user interface design.
+
+##  Developer
+
+**Itishree Tripathy**
+
+Computer Science and Engineering Student
+
+GitHub: [CODER-ITISHREE](https://github.com/CODER-ITISHREE)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
